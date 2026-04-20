@@ -20,7 +20,7 @@ app.use(express.urlencoded({ extended: true }));
 
 // Session middleware (optional – remove if using JWT instead)
 app.use(session({
-  secret: 'a_strong_secret_key', // replace with secure key
+  secret: process.env.SESSION_SECRET, // replace with secure key
   resave: false,
   saveUninitialized: false,
   cookie: { secure: false } // set true if using HTTPS
