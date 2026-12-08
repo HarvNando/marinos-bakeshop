@@ -4,3 +4,8 @@ node_modules/
 .DS_Store
 # Local Netlify folder
 .netlify
+
+# large media and real-data dumps
+*.mp4
+*.mkv
+Marinos_bakeshop.sql
